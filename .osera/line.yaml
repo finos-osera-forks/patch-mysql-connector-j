@@ -1,0 +1,5 @@
+# Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+line: mysql-connector-j-8.0
+repository: patch-mysql-connector-j
+members:
+  - com.mysql:mysql-connector-j
